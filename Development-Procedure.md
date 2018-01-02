@@ -12,5 +12,5 @@ I thought to write down the development procedure while working on the code base
 
 without reseting device `nodemcu-uploader` fails to upload.
 
-Hard reset (disconnect power) is required if PANICS occur as seen with `nodemcu-tool` while developing.
+Hard reset (disconnect power) is required if PANICs occur as seen with `nodemcu-tool` while developing.
 
