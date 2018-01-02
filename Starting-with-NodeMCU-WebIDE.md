@@ -1,7 +1,7 @@
 Once you cloned/forked the `nodemcu-webide` the WebIDE does not work out of the box:
 - edit `httpserver/httpserver-conf.lua`
    - SOFTAP: make the device work as Access Point (AP), e.g. `http://192.168.111.1/` will be the URL once you joined the WIFI AP.
-   - STATION: edit SSID and Password of your WIFI, so the device can join the network (e.g. `http://192.168.0.32/`)
+   - STATION: edit SSID and Password of your WIFI, so the device can join your WIFI network (e.g. `http://192.168.0.32/`)
  - run `make upload_all` and make sure it proceeds without error
  - run `nodemcu-tool terminal`, or any other tool to connect to the serial of your device, then once reset the device the console will display how to access the WebIDE (depending on the mode you chose)
 
